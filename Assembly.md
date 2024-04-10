@@ -3,6 +3,8 @@ This is where you'll find all the assembly informations.
 ## 1.1 Overview
 Our Robot is made of different parts. All of witch are made with an intent. 
 
+The cad files are integrated to this repository but there are some images down bellow to give a optimal documentation.
+
 There are:
 1. 4 legs
 2. A body/torso
@@ -11,6 +13,19 @@ There are:
 5. External power-supply
 
 ## 1.2 Leg assembly
+The leg is composed of 3 main 3d printed parts:
+1. The Shoulder
+2. The Femur
+3. The Tibia
+
+### Shoulder
+There are 4 shoulders on the robot. They are all similar/symmetric but the servo mount point for the shoulder joint are mirrored from front to back.
+
+![Left Front Shoulder]
+
+
+
+
 
 
 
