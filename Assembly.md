@@ -18,10 +18,15 @@ The leg is composed of 3 main 3d printed parts:
 2. The Femur
 3. The Tibia
 
-### Shoulder
+An important step before putting the legs on the body is to calibrate them using the calibration program on a computer and an Arduino Mega. (Arduino Mega for 12 pwm pins)
+
+
+### 1.2.1 Shoulder
 There are 4 shoulders on the robot. They are all similar/symmetric but the servo mount point for the shoulder joint are mirrored from front to back.
 
-![Left Front Shoulder]
+![Left Front Shoulder]() **---------------TODO**
+
+
 
 
 
