@@ -22,3 +22,6 @@ The second microcontroller polls a BNO055 for gyro and accelerometer data at a r
 The arduinos are able to fetch data from topic with serial communication by using the rosserial communication protocol. By extension, this means that it can uses standard ROS messages such as Float64Multiarrays, however those tend to be too heavy for high speed control loops on underperforming micontroller, hence why we have custom ROS messages for commands (controls::servo_cmd) and for feedback (controls::BNO). Should there be a need to rebuild the ros_lib containing those custom messages, you must first delete the current ros_lib, then use the following command:
 
 `rosrun rosserial_arduino make_libraries.py {absolute/path/to/lib} controls`
+
+## Gait configuration
+While we have arrived to a certain configuration for our quadruped's gait, it will very likely be necessary to fine tune at least one or two parameters for your own robot. In `/alphabear_config/config/gait` the file `gait.yaml` contains the parameters to tune the gait of the robot. Every parameter is explained on [CHAMP's github](https://github.com/chvmp/champ?tab=readme-ov-file#4-tuning-gait-parameters). Don't forget to `catkin_make` between every change made there.
