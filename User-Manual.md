@@ -1,12 +1,10 @@
-# User manual 
-
 ## First time running the program
 After successfully installing [Development Environment](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3?tab=readme-ov-file#development-environment), you need to source the right folder for the executing program. Make sure that you are sourcing in the `~/control/ros_ws` directory.
 ```bash
 source /dev/setup.bash
 ```
 
-After, you can `catkin_make` for updating the executables.
+After, you can `catkin_make` for updating the executables. Stay in the `~/control/ros_ws` directory when launching the executables. 
 
 ***
 
@@ -17,12 +15,16 @@ For controlling the robot with your keyboard, you need to launch this command on
 ```bash
 roslaunch controls controls.launch
 ```
+This launch all the useful files on the Pi. You can see what file are used for making the robot walk here: [Control_pi launch file](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3/blob/fe66e66c5eeaaf14bd9ed78468808a17d75cbc82/control/ros_ws/src/controls/launch/controls_pi.launch)
 
-If you want a map of the robot's environment, just type this command in your terminal:
+If you want a map of the robot's environment, you can launch the RViz file. The RViz is 
 
 ```bash
 roslaunch controls rviz.launch
 ```
+![434634661_808600541140367_9163146959725650307_n](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3/assets/95887260/8c1532e9-4ca5-4c74-80b3-503a5ec139f3)
+
+
 
 ## Using the robot with a joystick
 
@@ -33,3 +35,13 @@ roslaunch controls rviz.launch joystick:=true
 ## Using the robot autonomously with the _LiDAR_
 
 If you want to send the robot command via it's 
+
+### Changing the _LiDAR_ 
+In this project, we used a RPlidar from Slamtec. _CHAMP_ already have a couple pre-configured ROS packages for differents _LiDARs_. If you use a different one, please change the argument value in the controls_pi.launch file. Here is the value you need to change depending on your _LiDAR_: [_CHAMP_ pre-configured lidar](https://github.com/chvmp/champ/wiki/Hardware-Integration#5-light-detection-and-ranging-sensor-lidar).
+
+
+```bash
+<arg name="laser" value="sim"/>
+```
+
+
