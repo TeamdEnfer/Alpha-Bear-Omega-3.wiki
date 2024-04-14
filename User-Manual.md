@@ -39,9 +39,8 @@ If you want to send the robot command via it's
 ### Changing the _LiDAR_ 
 In this project, we used a RPlidar from Slamtec. _CHAMP_ already have a couple pre-configured ROS packages for differents _LiDARs_. If you use a different one, please change the argument value in the controls_pi.launch file. Here is the value you need to change depending on your _LiDAR_: [_CHAMP_ pre-configured lidar](https://github.com/chvmp/champ/wiki/Hardware-Integration#5-light-detection-and-ranging-sensor-lidar).
 
+The line you need to change is here: [Control_pi launch file](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3/blob/fe66e66c5eeaaf14bd9ed78468808a17d75cbc82/control/ros_ws/src/controls/launch/controls_pi.launch#L14)
 
-```bash
-<arg name="laser" value="sim"/>
-```
+
 
 
