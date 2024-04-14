@@ -48,3 +48,5 @@ The line you need to change is here: [Control_pi launch file](https://github.com
 <arg name="laser" value="#### your lidar value ###"/>
 ```
 
+## Using the GUI
+
