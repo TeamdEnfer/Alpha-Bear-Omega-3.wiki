@@ -1,5 +1,5 @@
 ## First time running the program
-After successfully installing [Development Environment](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3?tab=readme-ov-file#development-environment), you need to source the right folder for the executing program. Make sure that you are sourcing in the `~/control/ros_ws` directory.
+After successfully installing [Development Environment](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3?tab=readme-ov-file#development-environment) and [Robot Environment](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3?tab=readme-ov-file#robot-environment), you need to source the right folder for the executing program. Make sure that you are sourcing in the `~/control/ros_ws` directory.
 ```bash
 source /dev/setup.bash
 ```
