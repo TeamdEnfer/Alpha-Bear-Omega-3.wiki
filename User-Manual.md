@@ -26,11 +26,13 @@ roslaunch controls rviz.launch
 
 
 ## Using the robot with a joystick
-If you want to use a joystick, like a PS3 or a XBOX controller, 
+If you want to use a joystick, like a PS3 or a XBOX controller, just add the value of the joystick argument at true. 
 
 ```bash
 roslaunch controls rviz.launch joystick:=true
 ```
+
+You can change the controller type on the GUI. The robot can be controlled by a PS3 or XBOX joystick. 
 
 ## Using the robot autonomously with the _LiDAR_
 The launching process is the same as the [Using the robot without a joystick](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3/wiki/User-Manual/_edit#using-the-robot-without-a-joystick), but you need to launch the RViz map. 
