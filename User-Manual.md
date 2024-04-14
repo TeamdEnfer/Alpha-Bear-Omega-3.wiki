@@ -4,7 +4,8 @@ After successfully installing [Development Environment](https://github.com/Teamd
 source /dev/setup.bash
 ```
 
-After, you can `catkin_make` for updating the executables. Stay in the `~/control/ros_ws` directory when launching the executables. 
+After, you can `catkin_make` for updating the executables. Stay in the `~/control/ros_ws` directory while launching the executables. 
+If you modified files, you need to `catkin_make` before using the executables. This will upload the modification to the current files. 
 
 ***
 
