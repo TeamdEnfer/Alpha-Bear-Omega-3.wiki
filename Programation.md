@@ -6,8 +6,11 @@ Using ROS in a robotics project gives access to a vast amount of tools and packa
 To work with this project, it would be strongly advisable to be familiar with the ROS ecosystem, and to at the very least follow the [official tutorials](https://wiki.ros.org/ROS/Tutorials).
 
 ## CHAMP
-CHAMP packages are meant to be mostly left alone once built, but one important modification must be done if the project is built on the hardware suggested in the BOM. In `/champ/champ_base/src/quadruped_controller.cpp`, line 42: 
+CHAMP packages take care of the kinematics and controlers, and are meant to be mostly left alone once built, but one important modification must be done if the project is built on the hardware suggested in the BOM. In `/champ/champ_base/src/quadruped_controller.cpp`, line 42: 
 
 >double loop_rate = 200.0;
 
 This is the rate at which CHAMP sends new commands to the hardware interface, and therefore to the microcontrolers. Since this project uses Arduino by default, serial communication and processor clock speed becomes a problem very fast when trying to control twelve servos simultaneously while reading sensors and sending feedback, which is the reason why motors are actuated from an Arduino, and sensors/feedback is handled from another. However, 200Hz is still too fast, and we recommend tuning this down to 25Hz, unless using better microcontrollers such as an ESP32.
+
+## Hardware interface
+After CHAMP does its magic, it outputs a command for every motor on the `/joint_group_position_controller/command` topic, and expects a feedback on the `joint_states` topic. Before relaying the command to microcontroler, the data on the topic must be copied on a lightweight message, and the command must be modified to take into account the gear ratios of the robot. This is done through the hardware interface, located in `/controls/src/hardware_interface.cpp`. The goal of the hardware interface is manage, interpret and direct information between the controlers, sensors, and motors.
