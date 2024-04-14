@@ -5,4 +5,9 @@ In this project, we use [CHAMP](https://github.com/chvmp/champ) for our kinemati
 Using ROS in a robotics project gives access to a vast amount of tools and packages which facilitates programming complex robots. It uses a publisher-subscriber model, which allows programs to be written in different languages (C++ or Python) and still be able to exchange data easily. Data is shared between programs through the use of "topics", which could be described as information boxes. A program typically will form a "node", which can subscribe and/or publish to a topic.
 To work with this project, it would be strongly advisable to be familiar with the ROS ecosystem, and to at the very least follow the [official tutorials](https://wiki.ros.org/ROS/Tutorials).
 
+## CHAMP
+CHAMP packages are meant to be mostly left alone once built, but one important modification must be done if the project is built on the hardware suggested in the BOM. In `/champ/champ_base/src/quadruped_controller.cpp`, line 42: 
 
+>double loop_rate = 200.0;
+
+This is the rate at which CHAMP sends new commands to the hardware interface, and therefore to the microcontrolers. Since this project uses Arduino by default, serial communication and processor clock speed becomes a problem very fast when trying to control twelve servos simultaneously while reading sensors and sending feedback, which is the reason why motors are actuated from an Arduino, and sensors/feedback is handled from another. However, 200Hz is still too fast, and we recommend tuning this down to 25Hz, unless using better microcontrollers such as an ESP32.
