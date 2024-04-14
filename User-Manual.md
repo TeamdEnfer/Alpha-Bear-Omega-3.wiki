@@ -17,7 +17,7 @@ roslaunch controls controls.launch
 ```
 This launch all the useful files on the Pi. You can see what file are used for making the robot walk here: [Control_pi launch file](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3/blob/fe66e66c5eeaaf14bd9ed78468808a17d75cbc82/control/ros_ws/src/controls/launch/controls_pi.launch)
 
-If you want a map of the robot's environment, you can launch the RViz file. The RViz is 
+If you want a map of the robot's environment, you can launch the RViz file. The RViz is a _package_ used for visualizing the robot in 3-D maps. On the other hand, in this case, the _LiDAR_ can only do 2-D map. 
 
 ```bash
 roslaunch controls rviz.launch
