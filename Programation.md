@@ -17,3 +17,8 @@ After CHAMP does its magic, it outputs a command for every motor on the `/joint_
 The hardware interface's loop is run by default at 100Hz. This is set in the constructor, and should not be set below this value but could be set to a higher value if needed.
 
 ## Microcontrollers
+Microcontroller performance is the bottleneck of this projet, and is the reason why there are two of them. The first one, a Arduino Mega, controls the servo motors by monitoring the `Command` topic. Every new set of command on this topic will trigger an interupt that will assign the command's values to each of the 12 servos with the use of the servo.h library. 
+The second microcontroller polls a BNO055 for gyro and accelerometer data at a rate of 50Hz, and publishes the feedback to the topic `Feedback` in a controls::BNO custom message.
+The arduinos are able to fetch data from topic with serial communication by using the rosserial communication protocol. By extension, this means that it can uses standard ROS messages such as Float64Multiarrays, however those tend to be too heavy for high speed control loops on underperforming micontroller, hence why we have custom ROS messages for commands (controls::servo_cmd) and for feedback (controls::BNO). Should there be a need to rebuild the ros_lib containing those custom messages, you must first delete the current ros_lib, then use the following command:
+
+`rosrun rosserial_arduino make_libraries.py {absolute/path/to/lib} controls`
