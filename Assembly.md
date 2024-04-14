@@ -26,6 +26,9 @@ There are 4 shoulders on the robot. They are all similar/symmetric but the servo
 
 ![Left Front Shoulder]() **---------------TODO**
 
+## 1.3 Electric
+Electric should be assemble as the electrical plan show. be sure to verifie that the cable you use has a sufficient current capacity­. 8V wires where all the current for servos goes through should be at least an 14 awg. Any DC-DC converter that respect voltage and power given on the plan will be good. For connection we used wago and dupont connector. 
+
 
 
 
