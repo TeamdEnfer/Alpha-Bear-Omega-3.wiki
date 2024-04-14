@@ -3,6 +3,7 @@ After successfully installing [Development Environment](https://github.com/Teamd
 ```bash
 source /dev/setup.bash
 ```
+Each time that you change the terminal, you need to resource with this line. This is not optional, because the current terminal need to have access to the `ros_ws` files. 
 
 After, you can `catkin_make` for updating the executables. Stay in the `~/control/ros_ws` directory while launching the executables. 
 If you modified files, you need to `catkin_make` before using the executables. This will upload the modification to the current files. 
