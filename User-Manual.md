@@ -35,7 +35,7 @@ roslaunch controls rviz.launch joystick:=true
 You can change the controller type on the GUI. The robot can be controlled by a PS3 or XBOX joystick. 
 
 ## Using the robot autonomously with the _LiDAR_
-The launching process is the same as the [Using the robot without a joystick](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3/wiki/User-Manual/_edit#using-the-robot-without-a-joystick), but you need to launch the RViz map. 
+The launching process is the same as the [Using the robot without a joystick](https://github.com/TeamdEnfer/Alpha-Bear-Omega-3/wiki/User-Manual#using-the-robot-without-a-joystick), but you need to launch the RViz map. 
 
 You can send navigation goal with the _2D Nav Goal_. The robot is now in its autonomous state, and it will go on until the goal is reached. If there is any obstacle in its way, it will recalculate its trajectory, until it finds a way out. The commands from the map overrule the commands from the teleop. 
 
