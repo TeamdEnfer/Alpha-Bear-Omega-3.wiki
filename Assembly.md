@@ -37,7 +37,7 @@ First thing is to mount the servo motors on the shoulder with 6-32 bolts and nut
 
 ![Right Front Shoulder servo assembly]()-----------------<
 
-Then add the tibia 
+Then add the tibia coupler
 
 ### 1.2.2 Femur and Tibia
 
