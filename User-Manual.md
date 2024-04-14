@@ -26,6 +26,7 @@ roslaunch controls rviz.launch
 
 
 ## Using the robot with a joystick
+If you want to use a joystick, like a PS3 or a XBOX controller, 
 
 ```bash
 roslaunch controls rviz.launch joystick:=true
