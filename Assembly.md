@@ -75,7 +75,7 @@ The assembly at this point should look like this, where the tibia motor coupler 
 ### 1.2.3 Calibration
 After a leg is assembled and before it's servos are connected to the part, the servo need to be moved to the calibration angle. It's is just a position where the mechanical leg and the servo angles will meet reliably with an easy fastening position.
 
-Connect the servos to the Arduino mega PWM pins and Power to an external source (7.5V). Don't forget to connect the grounds together. And don't forget the servo motor.
+Connect the servos to the Arduino mega PWM pins and Power to an external source (7.5V). Don't forget to connect the grounds together. And don't forget the shoulder servo motor.
 
 Then upload the Arduino calibration program to the Arduino Mega and launch the calibration node. After that, power the legs to move the servo motors to there positions.
 
