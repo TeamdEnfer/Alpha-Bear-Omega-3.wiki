@@ -66,7 +66,7 @@ roslaunch controls controls.launch show_GUI:=true
 
 ### Features
 
-In the GUI you can specify a command in angle (deg) to a servomotor. The commands can be specified using either the sliders or the entry boxes. In order to be able to send a command to a motor, you need to:  
+In the GUI, you can specify a command in angle (deg) to a servomotor. The commands can be specified using either the sliders or the entry boxes. In order to be able to send a command to a motor, you need to:  
 
 1) Toggle the 'Controller' button to `Manual`;
 > The control panel is disabled if it's set to `CHAMP`
