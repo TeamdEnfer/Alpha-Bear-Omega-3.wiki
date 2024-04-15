@@ -1,3 +1,3 @@
-Welcome to the Alpha-Bear-Omega-3 wiki!
+Welcome to the $\alpha-$:bear: $-\Omega-\pi$ wiki!
 
 
