@@ -52,11 +52,34 @@ The line you need to change is here: [Control_pi launch file](https://github.com
 
 ## Using the GUI
 
-N.B.
-> As of the project's deadline, the GUI is exclusively used for fine control over an individual motor.  
+> N.B. As of the project's deadline, the GUI is exclusively used for fine control over an individual motor.  
 
-To launch the GUI when launching the main program, set the argument `show_gui` to `true`:
+To launch the GUI when launching the main program, set the argument `show_GUI` to `true`:
 
 ```bash
-roslaunch controls controls.launch show_GUI:=True
+roslaunch controls controls.launch show_GUI:=true
 ```
+
+### Before using the GUI
+
+> ***IMPORTANT!*** BEFORE using the GUI, you should do `rostopic echo /Command` when all servos are at their "zero-ing" position, and you should log the results. These are the angle commands sent by CHAMP and they will be used when modifying the zero-ing positions' values.
+
+### Features
+
+In the GUI you can specify a command in angle (deg) to a servomotor. The commands can be specified using either the sliders or the entry boxes. In order to be able to send a command to a motor, you need to:  
+
+1) Toggle the 'Controller' button to `Manual`;
+> The control panel is disabled if it's set to `CHAMP`
+2) Select a leg with the selection (combo) box;
+> In order for the selection to take place, you **must** click the `Change Leg` button
+
+### Release `v1.0` notes
+
+> The `set zero` buttons do essentially nothing; they currently just re-send the latest command.
+> The GUI version released in `main` is `v1.0`; `v1.1` was in development at some point, but the changes were lost in an unfortunate `git merge` incident. Oops!
+
+### A note on modifying zero-ing positions
+
+> ***IMPORTANT!*** The GUI does NOT alter the servos' zero-ing position.  
+
+When a servo is "calibrated", the angle should be logged. To modify the actual zero-ong position, modify the appropriate value by changing the offset to `CHAMP_angle_cmd - GUI_angle`, using the commands previously logged. The sign of the offset SHOULD be correct; if not, then experiment a bit 😄.
