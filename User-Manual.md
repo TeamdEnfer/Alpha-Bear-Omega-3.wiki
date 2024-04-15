@@ -52,3 +52,11 @@ The line you need to change is here: [Control_pi launch file](https://github.com
 
 ## Using the GUI
 
+N.B.
+> As of the project's deadline, the GUI is exclusively used for fine control over an individual motor.  
+
+To launch the GUI when launching the main program, set the argument `show_gui` to `true`:
+
+```bash
+roslaunch controls controls.launch show_GUI:=True
+```
