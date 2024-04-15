@@ -1,1 +1,1 @@
-Alpha-Bear-Omega-3 | Project of Robotics Engineering students in S4 from Université de Sherbrooke | 2024
+$\alpha-$:bear: $-\Omega-\pi$ | A project from six second year Robotics Engineering students from Université de Sherbrooke | H24-GRO-68
